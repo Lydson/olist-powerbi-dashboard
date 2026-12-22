@@ -1,0 +1,15 @@
+# Dados brutos (baixe no Kaggle, não versione)
+data/
+*.csv
+
+# Temporários do Power BI e do Office
+*.tmp
+~$*
+*.pbix.bak
+.pbi/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
