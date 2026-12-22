@@ -110,7 +110,7 @@ Usei o Claude (Anthropic) como tutor ao longo do projeto: para criar a tabela ca
 ## Autor
 
 **Lydson San Miguel**
-LinkedIn: [adicione aqui o link do seu perfil]
+[LinkedIn](https://www.linkedin.com/in/lydson/) · [GitHub](https://github.com/Lydson)
 
 ## Licença
 
