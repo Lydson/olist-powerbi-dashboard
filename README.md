@@ -93,7 +93,7 @@ O código completo, com as colunas calculadas e as etapas do Power Query, está 
 ## Como abrir
 
 1. Instale o **Power BI Desktop** (gratuito, somente Windows).
-2. Abra `dashboard/olist_dashboard.pbix`. Os dados já estão embutidos no arquivo.
+2. Baixe o arquivo olist_dashboard.pbix na [página de Releases](https://github.com/Lydson/olist-powerbi-dashboard/releases/latest) e abra no Power BI Desktop. Os dados já estão embutidos no arquivo.
 3. Para atualizar a partir dos CSVs: baixe os dados no Kaggle, abra **Transformar dados > Configurações da fonte de dados** e aponte para a sua pasta.
 4. Para usar só o visual, importe o tema em **Exibição > Temas > Procurar temas** e escolha `theme/olist_tema_escuro_v2.json`.
 
